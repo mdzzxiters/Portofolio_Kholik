@@ -1,0 +1,293 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kholik Mudzakar - Projects</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+    <style>
+        .filter-buttons {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 1rem;
+            justify-content: center;
+            margin: 3rem 0;
+        }
+        
+        .filter-btn {
+            padding: 0.8rem 2rem;
+            border-radius: 30px;
+            background: var(--card-bg);
+            border: 1px solid var(--card-border);
+            color: var(--text);
+            cursor: pointer;
+            transition: all 0.3s;
+            font-weight: 500;
+        }
+        
+        .filter-btn.active,
+        .filter-btn:hover {
+            background: var(--primary);
+            color: white;
+            border-color: var(--primary);
+        }
+        
+        .project-card {
+            cursor: pointer;
+            opacity: 1;
+            transform: scale(1);
+            transition: all 0.3s;
+        }
+        
+        .project-card.hide {
+            opacity: 0;
+            transform: scale(0.8);
+            pointer-events: none;
+            position: absolute;
+        }
+    </style>
+</head>
+<body>
+    <div class="loader-wrapper"><div class="loader"></div></div>
+    <div class="cursor"></div>
+    <div class="cursor-follower"></div>
+    
+    <nav>
+        <div class="nav-container container">
+            <div class="logo">KM</div>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="projects.html" class="active">Projects</a></li>
+                <li><a href="skills.html">Skills</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+            <div style="display: flex; gap: 0.5rem;">
+                <button class="theme-toggle"><i class="fas fa-moon"></i></button>
+                <div class="mobile-menu"><i class="fas fa-bars"></i></div>
+            </div>
+        </div>
+    </nav>
+    
+    <main class="page-transition">
+        <div class="container">
+            <h1 class="section-title" data-aos="fade-right">Project Saya</h1>
+            <p class="subtitle" style="margin-bottom: 2rem;" data-aos="fade-right" data-aos-delay="100">
+                Beberapa karya terbaik yang telah saya buat untuk klien dari berbagai industri
+            </p>
+            
+            <!-- Filter Buttons -->
+            <div class="filter-buttons" data-aos="fade-up">
+                <button class="filter-btn active" data-filter="all">Semua</button>
+                <button class="filter-btn" data-filter="web">Web Development</button>
+                <button class="filter-btn" data-filter="mobile">Mobile Apps</button>
+                <button class="filter-btn" data-filter="design">UI/UX Design</button>
+            </div>
+            
+            <!-- Projects Grid -->
+            <div class="projects-grid" id="projectsGrid">
+                <!-- Project 1 - Web -->
+                <div class="project-card" data-category="web" data-aos="zoom-in-up">
+                    <div class="project-image" style="background: linear-gradient(135deg, #0066ff, #00cc99);">
+                        <div style="display: flex; justify-content: center; align-items: center; height: 100%; color: white; font-size: 4rem;">
+                            <i class="fas fa-store"></i>
+                        </div>
+                    </div>
+                    <div class="project-content">
+                        <h3 class="project-title">E-Commerce Platform</h3>
+                        <div class="project-tags">
+                            <span class="project-tag">React</span>
+                            <span class="project-tag">Node.js</span>
+                            <span class="project-tag">MongoDB</span>
+                        </div>
+                        <p style="color: var(--text-light); margin: 1rem 0;">
+                            Platform e-commerce lengkap dengan fitur keranjang, pembayaran, dan manajemen produk.
+                        </p>
+                        <div class="project-links">
+                            <a href="#" class="project-link"><i class="fas fa-eye"></i> Live Demo</a>
+                            <a href="#" class="project-link"><i class="fab fa-github"></i> GitHub</a>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Project 2 - Mobile -->
+                <div class="project-card" data-category="mobile" data-aos="zoom-in-up" data-aos-delay="100">
+                    <div class="project-image" style="background: linear-gradient(135deg, #ff6b6b, #ffd93d);">
+                        <div style="display: flex; justify-content: center; align-items: center; height: 100%; color: white; font-size: 4rem;">
+                            <i class="fas fa-utensils"></i>
+                        </div>
+                    </div>
+                    <div class="project-content">
+                        <h3 class="project-title">Food Delivery App</h3>
+                        <div class="project-tags">
+                            <span class="project-tag">Flutter</span>
+                            <span class="project-tag">Firebase</span>
+                            <span class="project-tag">Google Maps</span>
+                        </div>
+                        <p style="color: var(--text-light); margin: 1rem 0;">
+                            Aplikasi pesan antar makanan dengan tracking real-time dan sistem pembayaran digital.
+                        </p>
+                        <div class="project-links">
+                            <a href="#" class="project-link"><i class="fas fa-eye"></i> Live Demo</a>
+                            <a href="#" class="project-link"><i class="fab fa-github"></i> GitHub</a>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Project 3 - Design -->
+                <div class="project-card" data-category="design" data-aos="zoom-in-up" data-aos-delay="200">
+                    <div class="project-image" style="background: linear-gradient(135deg, #a18cd1, #fbc2eb);">
+                        <div style="display: flex; justify-content: center; align-items: center; height: 100%; color: white; font-size: 4rem;">
+                            <i class="fas fa-paint-brush"></i>
+                        </div>
+                    </div>
+                    <div class="project-content">
+                        <h3 class="project-title">Banking App Redesign</h3>
+                        <div class="project-tags">
+                            <span class="project-tag">Figma</span>
+                            <span class="project-tag">UI/UX</span>
+                            <span class="project-tag">Prototype</span>
+                        </div>
+                        <p style="color: var(--text-light); margin: 1rem 0;">
+                            Redesign aplikasi mobile banking dengan fokus pada kemudahan penggunaan dan keamanan.
+                        </p>
+                        <div class="project-links">
+                            <a href="#" class="project-link"><i class="fas fa-eye"></i> Lihat Desain</a>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Project 4 - Web -->
+                <div class="project-card" data-category="web" data-aos="zoom-in-up">
+                    <div class="project-image" style="background: linear-gradient(135deg, #667eea, #764ba2);">
+                        <div style="display: flex; justify-content: center; align-items: center; height: 100%; color: white; font-size: 4rem;">
+                            <i class="fas fa-school"></i>
+                        </div>
+                    </div>
+                    <div class="project-content">
+                        <h3 class="project-title">Sistem Manajemen Sekolah</h3>
+                        <div class="project-tags">
+                            <span class="project-tag">Laravel</span>
+                            <span class="project-tag">Vue.js</span>
+                            <span class="project-tag">MySQL</span>
+                        </div>
+                        <p style="color: var(--text-light); margin: 1rem 0;">
+                            Sistem lengkap untuk manajemen data siswa, guru, nilai, dan jadwal pelajaran.
+                        </p>
+                        <div class="project-links">
+                            <a href="#" class="project-link"><i class="fas fa-eye"></i> Live Demo</a>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Project 5 - Mobile -->
+                <div class="project-card" data-category="mobile" data-aos="zoom-in-up" data-aos-delay="100">
+                    <div class="project-image" style="background: linear-gradient(135deg, #11998e, #38ef7d);">
+                        <div style="display: flex; justify-content: center; align-items: center; height: 100%; color: white; font-size: 4rem;">
+                            <i class="fas fa-heartbeat"></i>
+                        </div>
+                    </div>
+                    <div class="project-content">
+                        <h3 class="project-title">Healthcare App</h3>
+                        <div class="project-tags">
+                            <span class="project-tag">React Native</span>
+                            <span class="project-tag">Node.js</span>
+                            <span class="project-tag">PostgreSQL</span>
+                        </div>
+                        <p style="color: var(--text-light); margin: 1rem 0;">
+                            Aplikasi konsultasi dokter online dengan fitur chat, video call, dan resep digital.
+                        </p>
+                        <div class="project-links">
+                            <a href="#" class="project-link"><i class="fas fa-eye"></i> Live Demo</a>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Project 6 - Design -->
+                <div class="project-card" data-category="design" data-aos="zoom-in-up" data-aos-delay="200">
+                    <div class="project-image" style="background: linear-gradient(135deg, #f093fb, #f5576c);">
+                        <div style="display: flex; justify-content: center; align-items: center; height: 100%; color: white; font-size: 4rem;">
+                            <i class="fas fa-chart-line"></i>
+                        </div>
+                    </div>
+                    <div class="project-content">
+                        <h3 class="project-title">Analytics Dashboard</h3>
+                        <div class="project-tags">
+                            <span class="project-tag">UI Design</span>
+                            <span class="project-tag">Data Viz</span>
+                            <span class="project-tag">Dashboard</span>
+                        </div>
+                        <p style="color: var(--text-light); margin: 1rem 0;">
+                            Desain dashboard analitik dengan visualisasi data interaktif untuk perusahaan finansial.
+                        </p>
+                        <div class="project-links">
+                            <a href="#" class="project-link"><i class="fas fa-eye"></i> Lihat Desain</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+    
+    <footer>
+        <div class="container footer-content">
+            <div>© 2024 Kholik Mudzakar. All rights reserved.</div>
+            <div class="footer-links">
+                <a href="#">Privacy Policy</a>
+                <a href="#">Terms of Service</a>
+                <a href="contact.html">Contact</a>
+            </div>
+        </div>
+    </footer>
+    
+    <div class="floating-share">
+        <button class="floating-share-btn"><i class="fas fa-share-alt"></i></button>
+        <div class="share-options">
+            <a href="https://wa.me/?text=Kholik%20Mudzakar%20-%20Developer%20Portfolio" class="share-option"><i class="fab fa-whatsapp"></i></a>
+            <a href="https://www.facebook.com/sharer/sharer.php?u=https://kholikdev.vercel.app" class="share-option"><i class="fab fa-facebook"></i></a>
+            <a href="https://twitter.com/intent/tweet?text=Kholik%20Mudzakar%20-%20Developer%20Portfolio&url=https://kholikdev.vercel.app" class="share-option"><i class="fab fa-twitter"></i></a>
+            <a href="#" class="share-option" onclick="navigator.clipboard.writeText('https://kholikdev.vercel.app'); alert('Link disalin!'); return false;"><i class="fas fa-link"></i></a>
+        </div>
+    </div>
+    
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="js/main.js"></script>
+    <script>
+        AOS.init({ duration: 1000, once: true });
+        
+        // Filter functionality
+        const filterButtons = document.querySelectorAll('.filter-btn');
+        const projectCards = document.querySelectorAll('.project-card');
+        
+        filterButtons.forEach(button => {
+            button.addEventListener('click', () => {
+                // Update active button
+                filterButtons.forEach(btn => btn.classList.remove('active'));
+                button.classList.add('active');
+                
+                const filterValue = button.getAttribute('data-filter');
+                
+                // Filter projects
+                projectCards.forEach(card => {
+                    if (filterValue === 'all' || card.getAttribute('data-category') === filterValue) {
+                        card.style.display = 'block';
+                        setTimeout(() => {
+                            card.style.opacity = '1';
+                            card.style.transform = 'scale(1)';
+                        }, 10);
+                    } else {
+                        card.style.opacity = '0';
+                        card.style.transform = 'scale(0.8)';
+                        setTimeout(() => {
+                            card.style.display = 'none';
+                        }, 300);
+                    }
+                });
+            });
+        });
+    </script>
+</body>
+</html>

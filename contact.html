@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kholik Mudzakar - Contact</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <div class="loader-wrapper"><div class="loader"></div></div>
+    <div class="cursor"></div>
+    <div class="cursor-follower"></div>
+    
+    <nav>
+        <div class="nav-container container">
+            <div class="logo">KM</div>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="projects.html">Projects</a></li>
+                <li><a href="skills.html">Skills</a></li>
+                <li><a href="contact.html" class="active">Contact</a></li>
+            </ul>
+            <div style="display: flex; gap: 0.5rem;">
+                <button class="theme-toggle"><i class="fas fa-moon"></i></button>
+                <div class="mobile-menu"><i class="fas fa-bars"></i></div>
+            </div>
+        </div>
+    </nav>
+    
+    <main class="page-transition">
+        <div class="container">
+            <h1 class="section-title" data-aos="fade-right">Hubungi Saya</h1>
+            <p class="subtitle" style="margin-bottom: 3rem;" data-aos="fade-right" data-aos-delay="100">
+                Punya ide proyek? Butuh bantuan teknis? Mari diskusikan!
+            </p>
+            
+            <div class="contact-section">
+                <!-- Contact Info -->
+                <div class="contact-info">
+                    <div class="contact-item" data-aos="fade-up">
+                        <div class="contact-icon">
+                            <i class="fab fa-whatsapp"></i>
+                        </div>
+                        <div class="contact-text">
+                            <h3>WhatsApp</h3>
+                            <a href="https://wa.me/62878933947151?text=Halo%20Kholik%2C%20saya%20tertarik%20dengan%20jasa%20Anda" target="_blank">
+                                +62 878-9339-47151
+                            </a>
+                        </div>
+                    </div>
+                    
+                    <div class="contact-item" data-aos="fade-up" data-aos-delay="100">
+                        <div class="contact-icon">
+                            <i class="fab fa-instagram"></i>
+                        </div>
+                        <div class="contact-text">
+                            <h3>Instagram</h3>
+                            <a href="https://www.instagram.com/justdezet.a?igsh=d3B3djF5YnFtM2Mx" target="_blank">
+                                @justdezet.a
+                            </a>
+                        </div>
+                    </div>
+                    
+                    <div class="contact-item" data-aos="fade-up" data-aos-delay="150">
+                        <div class="contact-icon">
+                            <i class="far fa-envelope"></i>
+                        </div>
+                        <div class="contact-text">
+                            <h3>Email</h3>
+                            <a href="mailto:kholik.mudzakar@example.com">
+                                kholik.mudzakar@example.com
+                            </a>
+                        </div>
+                    </div>
+                    
+                    <div class="contact-item" data-aos="fade-up" data-aos-delay="200">
+                        <div class="contact-icon">
+                            <i class="fab fa-github"></i>
+                        </div>
+                        <div class="contact-text">
+                            <h3>GitHub</h3>
+                            <a href="https://github.com/kholikdev" target="_blank">
+                                /kholikdev
+                            </a>
+                        </div>
+                    </div>
+                    
+                    <div class="contact-item" data-aos="fade-up" data-aos-delay="250">
+                        <div class="contact-icon">
+                            <i class="fab fa-linkedin"></i>
+                        </div>
+                        <div class="contact-text">
+                            <h3>LinkedIn</h3>
+                            <a href="#" target="_blank">
+                                /in/kholik-mudzakar
+                            </a>
+                        </div>
+                    </div>
+                    
+                    <!-- Social Share -->
+                    <div class="social-share" style="margin-top: 3rem;">
+                        <h3 style="margin-bottom: 1rem;">Bagikan Portfolio</h3>
+                        <div style="display: flex; gap: 1rem;">
+                            <a href="#" class="share-btn" onclick="window.open('https://www.facebook.com/sharer/sharer.php?u='+encodeURIComponent(window.location.href), '_blank', 'width=600,height=400'); return false;">
+                                <i class="fab fa-facebook-f"></i>
+                            </a>
+                            <a href="#" class="share-btn" onclick="window.open('https://twitter.com/intent/tweet?text='+encodeURIComponent('Kholik Mudzakar - Developer Portfolio')+'&url='+encodeURIComponent(window.location.href), '_blank', 'width=600,height=400'); return false;">
+                                <i class="fab fa-twitter"></i>
+                            </a>
+                            <a href="#" class="share-btn" onclick="window.open('https://www.linkedin.com/sharing/share-offsite/?url='+encodeURIComponent(window.location.href), '_blank', 'width=600,height=400'); return false;">
+                                <i class="fab fa-linkedin-in"></i>
+                            </a>
+                            <a href="#" class="share-btn" onclick="navigator.clipboard.writeText(window.location.href); alert('Link disalin!'); return false;">
+                                <i class="fas fa-link"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Contact Form -->
+                <div class="contact-form-container" data-aos="fade-up" data-aos-delay="300">
+                    <form class="contact-form" id="contactForm">
+                        <h2 style="margin-bottom: 2rem; color: var(--primary);">Kirim Pesan</h2>
+                        
+                        <div class="form-group">
+                            <input type="text" id="name" placeholder=" " required>
+                            <label for="name">Nama Lengkap</label>
+                        </div>
+                        
+                        <div class="form-group">
+                            <input type="email" id="email" placeholder=" " required>
+                            <label for="email">Email</label>
+                        </div>
+                        
+                        <div class="form-group">
+                            <select id="projectType" required>
+                                <option value="" disabled selected hidden></option>
+                                <option value="web">Web Development</option>
+                                <option value="mobile">Mobile App</option>
+                                <option value="design">UI/UX Design</option>
+                                <option value="other">Lainnya</option>
+                            </select>
+                            <label for="projectType">Jenis Proyek</label>
+                        </div>
+                        
+                        <div class="form-group">
+                            <textarea id="message" rows="5" placeholder=" " required></textarea>
+                            <label for="message">Deskripsi Proyek</label>
+                        </div>
+                        
+                        <button type="submit" class="submit-btn">
+                            <i class="fas fa-paper-plane"></i> Kirim Pesan
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </main>
+    
+    <footer>
+        <div class="container footer-content">
+            <div>© 2024 Kholik Mudzakar. All rights reserved.</div>
+            <div class="footer-links">
+                <a href="#">Privacy Policy</a>
+                <a href="#">Terms of Service</a>
+                <a href="contact.html">Contact</a>
+            </div>
+        </div>
+    </footer>
+    
+    <div class="floating-share">
+        <button class="floating-share-btn"><i class="fas fa-share-alt"></i></button>
+        <div class="share-options">
+            <a href="https://wa.me/?text=Kholik%20Mudzakar%20-%20Developer%20Portfolio" class="share-option" target="_blank"><i class="fab fa-whatsapp"></i></a>
+            <a href="https://www.facebook.com/sharer/sharer.php?u=https://kholikdev.vercel.app" class="share-option" target="_blank"><i class="fab fa-facebook"></i></a>
+            <a href="https://twitter.com/intent/tweet?text=Kholik%20Mudzakar%20-%20Developer%20Portfolio&url=https://kholikdev.vercel.app" class="share-option" target="_blank"><i class="fab fa-twitter"></i></a>
+            <a href="#" class="share-option" onclick="navigator.clipboard.writeText('https://kholikdev.vercel.app'); alert('Link disalin!'); return false;"><i class="fas fa-link"></i></a>
+        </div>
+    </div>
+    
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="js/main.js"></script>
+    <script>
+        AOS.init({ duration: 1000, once: true });
+    </script>
+</body>
+</html>
